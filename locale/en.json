@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Vocal Remover",
+    "description": "Needs a free MVSEP account and API token. Removes vocals or splits stems in chat; the audio is uploaded to mvsep.com."
+  }
+}

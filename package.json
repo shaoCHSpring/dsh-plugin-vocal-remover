@@ -1,0 +1,60 @@
+{
+  "name": "dsh-plugin-vocal-remover",
+  "version": "1.0.0",
+  "description": "Remove vocals or split stems from a song inside the DSH chat, through the MVSEP cloud API.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shaoCHSpring/dsh-plugin-vocal-remover.git"
+  },
+  "homepage": "https://github.com/shaoCHSpring/dsh-plugin-vocal-remover#readme",
+  "bugs": {
+    "url": "https://github.com/shaoCHSpring/dsh-plugin-vocal-remover/issues"
+  },
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json",
+    "./icon": "./icon.svg",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "index.js",
+    "mvsep.js",
+    "icon.svg",
+    "locale",
+    "cordis.patch.yml",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "icon": "./icon.svg",
+  "dsh": {
+    "manifestVersion": 1,
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "test": "node --test test/mvsep.test.mjs test/plugin.test.mjs",
+    "test:sandbox": "node --test --test-isolation=none test/mvsep.test.mjs test/plugin.test.mjs"
+  },
+  "engines": {
+    "node": ">=22.19.0",
+    "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "dsh",
+    "deepseek-harness",
+    "vocal-remover",
+    "vocal-removal",
+    "stem-separation",
+    "stems",
+    "karaoke",
+    "acapella",
+    "mvsep",
+    "audio"
+  ]
+}

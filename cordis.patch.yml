@@ -1,0 +1,4 @@
+- insert:
+    - id: vocal-remover
+      name: dsh-plugin-vocal-remover
+      config: {}

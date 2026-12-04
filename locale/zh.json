@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "去人声与分轨",
+    "description": "需 MVSEP 账号和 API token。在对话里把歌曲去人声或拆成分轨，结果存到本地；音频会上传到 mvsep.com。"
+  }
+}
