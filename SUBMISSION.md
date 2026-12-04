@@ -22,6 +22,8 @@ git commit -m "fix: ..."
 git push
 ```
 
+> ⚠️ 推 `.github/workflows/*` 需要 token 带 `workflow` 权限，否则 GitHub 直接拒绝（`refusing to allow an OAuth App to create or update workflow`）。用 `gh auth refresh -s workflow` 授权后重推即可。本仓库的 `ci.yml` 目前就是因为这个限制还没进主分支（本地工作区里留着，`git status` 会显示未跟踪）。
+
 如果是换账号重新建仓：
 
 ```powershell
